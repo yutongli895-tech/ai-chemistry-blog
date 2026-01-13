@@ -1,0 +1,47 @@
+baseURL = 'https://aihuaxue.de5.net/'
+theme = "PaperMod"
+languageCode = 'zh-cn'
+title = 'AI赋能化学教学资源建设'
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true  # 允许渲染自定义 HTML 和化学样式
+
+[params]
+    # 化学学科感背景图：分子模型、显微镜下的晶体或现代化实验室
+    backgroundUrl = "https://images.unsplash.com/photo-1532187875605-1ef638279ee7?auto=format&fit=crop&q=80"
+    
+    env = "production"
+    title = "AI 化学教学"
+    description = "探索人工智能在分子建模、反应模拟及数字化化学实验中的深度应用"
+    
+    ShowReadingTime = true
+    ShowCodeCopyButtons = true
+    ShowToc = true
+
+    # 首页专家模式 (Profile Mode)
+    [params.profileMode]
+        enabled = true
+        title = "AI 赋能化学教学资源建设"
+        subtitle = "「 键连万物 · 智析微观 」<br/><span class='chem-subtitle'>Molecular Intelligence · Chemistry Education</span>"
+        [[params.profileMode.buttons]]
+            name = "🧪 资源库"
+            url = "/posts"
+        [[params.profileMode.buttons]]
+            name = "⬢ 课题简介"
+            url = "/about"
+
+# 菜单配置
+[[menu.main]]
+    name = "首页"
+    url = "/"
+    weight = 10
+[[menu.main]]
+    name = "化学资源"
+    url = "/posts"
+    weight = 20
+[[menu.main]]
+    name = "关于课题"
+    url = "/about"
+    weight = 30
